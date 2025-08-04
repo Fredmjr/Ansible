@@ -1,0 +1,21 @@
+- name: installing emacs
+  hosts: local
+  tasks:
+    - name: install nginx
+      apt:
+        name: nginx
+        state: present
+      become: yes
+    - name: run nginx
+      service:
+        name: nginx
+        state: started
+      become: yes
+    - name: docker package
+      community.docker.docker_image:
+        name: abc
+        tag: latest
+        build:
+          path: "{{ playbook_dir }}"
+        state: present
+        source: build

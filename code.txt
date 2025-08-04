@@ -1,0 +1,31 @@
+; ............................SERVER 1  --LIVE SERVICE............................
+;                   *************LIVE & LOCAL***************  
+
+; SERVER 1   - LOCALHOST 
+[local] ; //optional name key - to be called in install.yml  
+localhost ansible_connection=local ; //ip address of hosting site  
+
+
+
+
+; SERVER 1  --LIVE SERVICE.  
+[alwaysdata] ; //optional name key - to be called in install.yml  
+192.168.1 ; //ip address of hosting site  
+www.google.com;  // domian site where the hosting site is regirterd to   
+
+
+
+; ............................OPTIONAL SERVERS............................
+
+; SERVER 2  
+[alwaysdata] ; //optional name key - to be called in install.yml  
+192.168.1 ; //ip address of hosting site  
+www.google.com;  // domian site where the hosting site is regirterd to   
+
+
+; SERVER 3  
+[alwaysdata] ; //optional name key - to be called in install.yml  
+192.168.1 ; //ip address of hosting site  
+www.google.com;  // domian site where the hosting site is regirterd to   
+
+
